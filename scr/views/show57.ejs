@@ -1,0 +1,19 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Detalle de la Habitación</title>
+  <link rel="stylesheet" href="/css/style.css">
+</head>
+<body>
+  <div class="container">
+    <h1>Detalle de la habitación</h1>
+    <% if (habitacion) { %>
+      <p><strong>ID:</strong> <%= habitacion.id %></p>
+      <p><strong>No. Habitación:</strong> <%= habitacion.noHabitacion %></p>
+    <% } else { %>
+      <p>Habitación no encontrada.</p>
+    <% } %>
+    <a href="/" class="btn">Volver al inicio</a>
+  </div>
+</body>
+</html>
